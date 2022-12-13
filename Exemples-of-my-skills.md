@@ -1,7 +1,16 @@
-Here you can watch a video of some of my skills. Click on the desired video:
+Here you can watch a video of some my skills. Click on the desired video:
 
-[Install on a Azure Linux machine and deploy  the Blood-Bank and connect to remote database](https://youtu.be/ncqgT2WQ1kM)
+[Install on a AZURE Linux machine and DEPLOY  the Blood-Bank and connect to remote database](https://youtu.be/ncqgT2WQ1kM)
 
-[Deploying a simple script to a remote server using Jenkins ](https://youtu.be/QDGnYia1g5c)
+[Deploying a simple script to a remote server using JENKINS ](https://youtu.be/QDGnYia1g5c)
 
-[Create GitHub Actions for my task with any bash script that run an image ( ubuntu:latest ) and run a  script ](https://youtu.be/r2yevN7xBpU)
+[Create GitHub ACTIONS for my task with any bash script that run an image ( ubuntu:latest ) and run a  script ](https://youtu.be/r2yevN7xBpU)
+
+
+[Create Ubuntu server(Apache+PHP) and Setup WORDPRESS with remote acces to database mariadb ](https://youtu.be/ip8ww19xAHQ)
+
+[ PAAS -  Create simple site  in to FLY.io](https://youtu.be/v1lMXnKnpZw)
+
+[Configure the DOCKER compose and display the Blood-Bank](https://youtu.be/UEMJCuW2NQw)
+
+[ Configure MONGODB Compass.](https://youtu.be/xN14aAuSmDQ)
