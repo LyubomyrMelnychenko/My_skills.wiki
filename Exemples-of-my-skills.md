@@ -4,6 +4,8 @@ Here you can watch a video of some my skills. Click on the desired video:
 
 [Deploying a simple script to a remote server using JENKINS ](https://youtu.be/QDGnYia1g5c)
 
+[Jenkins pipeline](https://youtu.be/QIBxHSkLXMI)
+
 [Create GitHub ACTIONS for my task with any bash script that run an image ( ubuntu:latest ) and run a  script ](https://youtu.be/r2yevN7xBpU)
 
 
