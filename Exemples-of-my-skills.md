@@ -2,6 +2,8 @@ Here you can watch a video of some my skills. Click on the desired video:
 
 [Install on a AZURE Linux machine and DEPLOY  the Blood-Bank and connect to remote database](https://youtu.be/ncqgT2WQ1kM)
 
+[AZURE statik web app](https://youtu.be/um6eES06UUI)
+
 [Deploying a simple script to a remote server using JENKINS ](https://youtu.be/QDGnYia1g5c)
 
 [JENKINS pipeline](https://youtu.be/QIBxHSkLXMI)
