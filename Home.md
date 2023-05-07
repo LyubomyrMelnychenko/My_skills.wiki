@@ -1,1 +1,23 @@
 Welcome to the My_skil wiki!
+
+Here you can watch a video of some my skills. Click on the desired video:
+
+[Ansible managmement servers](https://youtu.be/Nv5AVxdxSps)
+
+[Install on a AZURE Linux machine and DEPLOY the web "Blood-Bank" and connect to remote database](https://youtu.be/ncqgT2WQ1kM)
+
+[AZURE statik web app](https://youtu.be/um6eES06UUI)
+
+[Deploying a simple script to a remote server using JENKINS](https://youtu.be/QDGnYia1g5c)
+
+[JENKINS pipeline](https://youtu.be/QIBxHSkLXMI)
+
+[Create GitHub ACTIONS for my task with any bash script that run an image ( ubuntu:latest ) and run a script](https://youtu.be/r2yevN7xBpU)
+
+[Create Ubuntu server(Apache+PHP) and Setup WORDPRESS with remote acces to database mariadb](https://youtu.be/ip8ww19xAHQ)
+
+[PAAS - Create simple site in to FLY.io](https://youtu.be/v1lMXnKnpZw)
+
+[Configure the DOCKER compose and display the Blood-Bank](https://youtu.be/UEMJCuW2NQw)
+
+[Configure MONGODB Compass.](https://youtu.be/xN14aAuSmDQ)
