@@ -1,5 +1,7 @@
 Here you can watch a video of some my skills. Click on the desired video:
 
+[Ansible managmement servers](https://youtu.be/Nv5AVxdxSps)
+
 [Install on a AZURE Linux machine and DEPLOY  the web "Blood-Bank" and connect to remote database](https://youtu.be/ncqgT2WQ1kM)
 
 [AZURE statik web app](https://youtu.be/um6eES06UUI)
