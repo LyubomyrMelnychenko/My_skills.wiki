@@ -1,5 +1,7 @@
 Here you can watch a video of some my skills. Click on the desired video:
 
+[Google Cloud skills](https://www.cloudskillsboost.google/public_profiles/5bcfeeb5-d67f-42dd-9662-7ca9da290add?locale=uk)
+
 [Ansible managmement servers](https://youtu.be/Nv5AVxdxSps)
 
 [Install on a AZURE Linux machine and DEPLOY  the web "Blood-Bank" and connect to remote database](https://youtu.be/ncqgT2WQ1kM)
