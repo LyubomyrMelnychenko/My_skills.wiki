@@ -1,6 +1,8 @@
-Welcome to the My_skil wiki!
+Welcome to the My_skil Wiki!
 
-Here you can watch a video of some my skills. Click on the desired video:
+Here you can watch a video of some of my skills. Click on the desired video:
+
+[Automating Infrastructure on Google Cloud with Terraform](https://youtu.be/jK0M08HKvJU)
 
 [Google Cloud skills](https://www.cloudskillsboost.google/public_profiles/5bcfeeb5-d67f-42dd-9662-7ca9da290add?locale=uk)
 
