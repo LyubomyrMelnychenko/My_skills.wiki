@@ -2,11 +2,11 @@ Welcome to the My_skil Wiki!
 
 Here you can watch a video of some of my skills. Click on the desired video:
 
+[Google Cloud skills](https://www.cloudskillsboost.google/public_profiles/5bcfeeb5-d67f-42dd-9662-7ca9da290add?locale=uk)
+
 [Managing Deployments Using Kubernetes Engine](https://youtu.be/iQVmytuFTew)
 
 [Automating Infrastructure on Google Cloud with Terraform](https://youtu.be/jK0M08HKvJU)
-
-[Google Cloud skills](https://www.cloudskillsboost.google/public_profiles/5bcfeeb5-d67f-42dd-9662-7ca9da290add?locale=uk)
 
 [Ansible managmement servers](https://youtu.be/Nv5AVxdxSps)
 
